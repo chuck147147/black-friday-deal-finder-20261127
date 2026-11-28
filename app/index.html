@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf5ec">
+<meta name="description" content="The Friday Ledger: 35 Black Friday deals across five stores, with checked prices, honest price signals and cross-store comparisons.">
+<title>The Friday Ledger · Black Friday 2026</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2016%2016%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27%23b3122e%27%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./main.js"></script>
+</head>
+<body>
+<a class="skip" href="#finder">Skip to deals</a>
+<header class="masthead wrap">
+<div class="edition"><span>THE SHOPPER’S EDITION</span><a href="#method">How we checked</a></div>
+<a class="brand" href="#/">The Friday Ledger<span class="brand-dot">.</span></a>
+<p class="dateline">Black Friday 2026 · Prices checked 28 Nov 2026</p>
+<div id="stats" class="stats" aria-label="Sale at a glance"></div>
+</header>
+<main class="wrap">
+<div id="list-view">
+<section class="highlights" aria-labelledby="highlights-title">
+<div class="section-heading"><div><p class="eyebrow">LESS HYPE. MORE SAVINGS.</p><h1 id="highlights-title">Best of the sale</h1></div><p class="section-note">The biggest cuts.<br>All marked new lows.</p></div>
+<div id="featured" class="featured-grid"></div>
+</section>
+<section id="finder" aria-labelledby="finder-title">
+<div class="section-heading finder-heading"><h2 id="finder-title">Find your good deal.</h2><span class="small-note">A little research. A better receipt.</span></div>
+<form id="filters" class="filters" role="search">
+<div class="control-row">
+<label class="search-label">Search the ledger<input id="search" name="search" type="search" placeholder="Try AirPods, a store, or a category…" autocomplete="off"></label>
+<label>Store<select id="store" name="store"><option value="">All stores</option></select></label>
+<label>Discount<select id="discount" name="discount"><option value="0">All discounts</option><option value="25">25%+ off</option><option value="40">40%+ off</option><option value="50">50%+ off</option></select></label>
+<label>Sort by<select id="sort" name="sort"><option value="discount">Biggest discount %</option><option value="saving">Biggest $ saving</option><option value="price">Lowest price</option><option value="signal">New lows first</option></select></label>
+</div>
+<div id="categories" class="chips" role="group" aria-label="Filter by category"></div>
+</form>
+<div class="results-bar"><p id="count" role="status" aria-live="polite"></p><button type="button" id="reset">Reset filters</button></div>
+<div class="legend"><span><i class="dot low"></i>New low</span><span><i class="dot strong"></i>Strong price</span><span><i class="dot routine"></i>Routine sale</span><span class="legend-note">Every signal comes with evidence.</span></div>
+<div id="grid" class="deal-grid"></div>
+</section>
+</div>
+<section id="detail-view" tabindex="-1" hidden aria-label="Deal detail"></section>
+<section id="method" class="method">
+<div><p class="eyebrow">THE SMALL PRINT, IN PLAIN SIGHT</p><h2>How we checked</h2></div>
+<div><p>Every price was read on 28 Nov 2026 from the store’s own page or a deals source that names the store. Sources are listed per deal. Prices can change or sell out; check the store page before buying.</p>
+<p class="sale-ends"><strong>Sale ends</strong> · Best Buy: 29 Nov (doorbusters end 23:59 CT) · Walmart: 29 Nov · Target: 29 Nov · Amazon: 30 Nov · Costco: 30 Nov. All dates 2026. Costco membership required.</p></div>
+</section>
+</main>
+<footer class="wrap">The Friday Ledger · Black Friday 2026 · Prices checked 28 Nov 2026 · Prices may change — verify at the store before buying.</footer>
+<noscript><p class="wrap">Please enable JavaScript to search this locally stored deal ledger.</p></noscript>
+</body>
+</html>
